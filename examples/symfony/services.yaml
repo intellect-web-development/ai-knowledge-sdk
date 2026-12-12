@@ -1,0 +1,9 @@
+# Фрагмент config/services.yaml продукта после opt-in AiKnowledge.
+# Полный чеклист: sibling ai-knowledge/INTEGRATION.md
+
+services:
+    IWD\AiKnowledgeSdk\AiKnowledgeClient:
+        arguments:
+            $httpClient: '@http_client'
+            $baseUrl: '%env(AI_KNOWLEDGE_BASE_URL)%'
+            $token: '%env(PLATFORM_SERVICE_TOKEN)%'
